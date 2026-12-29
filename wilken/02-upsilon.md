@@ -1,6 +1,6 @@
-[← Back](README.md)
+[← parent](README.md) ( [1](01-theta.md) 2 [3](03-examples.md) [4](04-table.md) )
 
-# υ の定義
+# ２章: υ の定義
 
 前提: [01 ϑᵢ と T^τ の定義](01-theta.md)
 

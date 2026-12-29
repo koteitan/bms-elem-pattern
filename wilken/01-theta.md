@@ -1,6 +1,6 @@
-[← Back](README.md)
+[← parent](README.md) ( 1 [2](02-upsilon.md) [3](03-examples.md) [4](04-table.md) )
 
-# ϑᵢ と T^τ の定義
+# １章: ϑᵢ と T^τ の定義
 
 出典は G. Wilken, "Pure Σ2-elementarity beyond the core" (2021) の 1 節と 2.1 節である。そこでは Wilken, "Ordinal arithmetic based on Skolem hulling" (2007) の 3 節の定義がまとめてある。以下の番号（定義 2.1 など）は 2021 年の論文のものである。
 

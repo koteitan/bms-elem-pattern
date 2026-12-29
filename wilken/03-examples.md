@@ -1,6 +1,6 @@
-[← Back](README.md)
+[← parent](README.md) ( [1](01-theta.md) [2](02-upsilon.md) 3 [4](04-table.md) )
 
-# ϑᵢ と υ の計算例
+# ３章: ϑᵢ と υ の計算例
 
 前提: [01 ϑᵢ と T^τ の定義](01-theta.md)、[02 υ の定義](02-upsilon.md)
 

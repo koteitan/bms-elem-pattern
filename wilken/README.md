@@ -1,4 +1,4 @@
-[← Back](../README.md)
+[← parent](../README.md)
 
 # Wilken の順序数表記：ϑᵢ、T^τ、υ
 

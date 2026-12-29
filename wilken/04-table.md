@@ -1,6 +1,6 @@
-[← Back](README.md)
+[← parent](README.md) ( [1](01-theta.md) [2](02-upsilon.md) [3](03-examples.md) 4 )
 
-# ϑᵢ と υ の対応表
+# ４章: ϑᵢ と υ の対応表
 
 前提: [01](01-theta.md)、[02](02-upsilon.md)、[03](03-examples.md)
 

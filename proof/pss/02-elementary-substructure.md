@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/02-elementary-substructure.md) | [Japanese](02-elementary-substructure.md)
+[← parent](README.md) ( [1](01-ordinals.md) 2 [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](en/02-elementary-substructure.md) | [Japanese](02-elementary-substructure.md) )
 
-# 構造と初等部分構造
+# ２章: 構造と初等部分構造
 
 前提: [01 順序数と ω₁](01-ordinals.md)
 

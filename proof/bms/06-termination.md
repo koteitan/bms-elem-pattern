@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/06-termination.md) | [Japanese](06-termination.md)
+[← parent](README.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) [3](03-block-form.md) [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) 6 ) ( [English](en/06-termination.md) | [Japanese](06-termination.md) )
 
-# すべての行数の停止性と整礎性
+# ６章: すべての行数の停止性と整礎性
 
 前提: [pss 05 配列、展開、安定ラベル](../pss/05-arrays-labels.md)、[pss 07 ω₁ の中の閉包と鎖](../pss/07-closure-chains.md)、[pss 08 停止性と整礎性](../pss/08-termination.md)、[05 すべての段の有限反映](05-finite-reflection.md)
 

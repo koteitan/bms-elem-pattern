@@ -1,4 +1,4 @@
-[← Back](../../README.md) | [English](README-en.md) | [Japanese](README.md)
+[← parent](../../README.md) | [English](README-en.md) | [Japanese](README.md)
 
 # Σ₃ 初等部分構造によるトリオ数列システムの停止性の証明
 

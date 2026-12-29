@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](03-patterns.md) | [Japanese](../03-patterns.md)
+[← parent](../README-en.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) 3 [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](03-patterns.md) | [Japanese](../03-patterns.md) )
 
-# R_N (Elementary Patterns of Resemblance)
+# Chapter 3: R_N (Elementary Patterns of Resemblance)
 
 Prerequisites: [01 Ordinals and ω₁](01-ordinals.md), [02 Structures and elementary substructures](02-elementary-substructure.md)
 

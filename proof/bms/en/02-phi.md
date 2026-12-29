@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](02-phi.md) | [Japanese](../02-phi.md)
+[← parent](../README-en.md) ( [1](01-cofinal-continuity.md) 2 [3](03-block-form.md) [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](02-phi.md) | [Japanese](../02-phi.md) )
 
-# The Formulas Φₘ: Connection to the Top, Seen from Inside
+# Chapter 2: The Formulas Φₘ: Connection to the Top, Seen from Inside
 
 Prerequisites: [pss 04 Properties P1–P7 of R_N](../../pss/en/04-pattern-properties.md), [01 P4′ and P2′](01-cofinal-continuity.md)
 

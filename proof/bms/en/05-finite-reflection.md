@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](05-finite-reflection.md) | [Japanese](../05-finite-reflection.md)
+[← parent](../README-en.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) [3](03-block-form.md) [4](04-cofinal-predecessors.md) 5 [6](06-termination.md) ) ( [English](05-finite-reflection.md) | [Japanese](../05-finite-reflection.md) )
 
-# Finite Reflection at Every Level
+# Chapter 5: Finite Reflection at Every Level
 
 Prerequisites: [pss 05 Arrays, expansion, and stable labels](../../pss/en/05-arrays-labels.md) §5, [pss 06 Finite reflection](../../pss/en/06-finite-reflection.md) §2–§4, [01](01-cofinal-continuity.md)–[04](04-cofinal-predecessors.md)
 

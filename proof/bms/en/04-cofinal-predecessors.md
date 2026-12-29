@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](04-cofinal-predecessors.md) | [Japanese](../04-cofinal-predecessors.md)
+[← parent](../README-en.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) [3](03-block-form.md) 4 [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](04-cofinal-predecessors.md) | [Japanese](../04-cofinal-predecessors.md) )
 
-# P7′: Predecessors Are Unbounded at the Lower End
+# Chapter 4: P7′: Predecessors Are Unbounded at the Lower End
 
 Prerequisites: [pss 04 Properties P1–P7 of R_N](../../pss/en/04-pattern-properties.md), [02 The formulas Φₘ](02-phi.md), [03 Writing coordinatewise conditions in block form](03-block-form.md)
 

@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](06-termination.md) | [Japanese](../06-termination.md)
+[← parent](../README-en.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) [3](03-block-form.md) [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) 6 ) ( [English](06-termination.md) | [Japanese](../06-termination.md) )
 
-# Termination and Well-Foundedness for Every Number of Rows
+# Chapter 6: Termination and Well-Foundedness for Every Number of Rows
 
 Prerequisites: [pss 05 Arrays, expansion, and stable labels](../../pss/en/05-arrays-labels.md), [pss 07 Closure inside ω₁ and chains](../../pss/en/07-closure-chains.md), [pss 08 Termination and well-foundedness](../../pss/en/08-termination.md), [05 Finite reflection at every level](05-finite-reflection.md)
 

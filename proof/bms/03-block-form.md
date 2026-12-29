@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/03-block-form.md) | [Japanese](03-block-form.md)
+[← parent](README.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) 3 [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](en/03-block-form.md) | [Japanese](03-block-form.md) )
 
-# 成分ごとの条件をブロックの形に書く
+# ３章: 成分ごとの条件をブロックの形に書く
 
 前提: [pss 02 構造と初等部分構造](../pss/02-elementary-substructure.md) §5、[02 論理式 Φₘ](02-phi.md)
 

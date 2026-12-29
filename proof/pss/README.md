@@ -1,4 +1,4 @@
-[← Back](../../README.md) | [English](README-en.md) | [Japanese](README.md)
+[← parent](../../README.md) | [English](README-en.md) | [Japanese](README.md)
 
 # Σ₂ 初等部分構造によるペア数列システムの停止性の証明
 

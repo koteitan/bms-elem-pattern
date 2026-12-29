@@ -1,4 +1,4 @@
-[← Back](../../README-en.md) | [English](README-en.md) | [Japanese](README.md)
+[← parent](../../README-en.md) | [English](README-en.md) | [Japanese](README.md)
 
 # Termination Proof of the Trio Sequence System via Σ₃-Elementary Substructures
 

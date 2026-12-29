@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](01-ordinals.md) | [Japanese](../01-ordinals.md)
+[← parent](../README-en.md) ( 1 [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](01-ordinals.md) | [Japanese](../01-ordinals.md) )
 
-# Ordinals and ω₁
+# Chapter 1: Ordinals and ω₁
 
 Prerequisites: none
 

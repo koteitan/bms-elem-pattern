@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/05-finite-reflection.md) | [Japanese](05-finite-reflection.md)
+[← parent](README.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) [3](03-block-form.md) [4](04-cofinal-predecessors.md) 5 [6](06-termination.md) ) ( [English](en/05-finite-reflection.md) | [Japanese](05-finite-reflection.md) )
 
-# すべての段の有限反映
+# ５章: すべての段の有限反映
 
 前提: [pss 05 配列、展開、安定ラベル](../pss/05-arrays-labels.md) §5、[pss 06 有限反映](../pss/06-finite-reflection.md) §2〜§4、[01](01-cofinal-continuity.md)〜[04](04-cofinal-predecessors.md)
 

@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/05-arrays-labels.md) | [Japanese](05-arrays-labels.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) 5 [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](en/05-arrays-labels.md) | [Japanese](05-arrays-labels.md) )
 
-# 配列、展開、安定ラベル
+# ５章: 配列、展開、安定ラベル
 
 前提: [01 順序数と ω₁](01-ordinals.md)
 

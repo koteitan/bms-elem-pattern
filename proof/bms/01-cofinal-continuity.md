@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/01-cofinal-continuity.md) | [Japanese](01-cofinal-continuity.md)
+[← parent](README.md) ( 1 [2](02-phi.md) [3](03-block-form.md) [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](en/01-cofinal-continuity.md) | [Japanese](01-cofinal-continuity.md) )
 
-# P4′ と P2′：すべての段での連続性と閉じ方
+# １章: P4′ と P2′：すべての段での連続性と閉じ方
 
 前提: [pss 02 構造と初等部分構造](../pss/02-elementary-substructure.md)、[pss 03 R_N](../pss/03-patterns.md)、[pss 04 R_N の性質 P1〜P7](../pss/04-pattern-properties.md)
 

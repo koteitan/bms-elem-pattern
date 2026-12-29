@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](05-arrays-labels.md) | [Japanese](../05-arrays-labels.md)
+[← parent](../README-en.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) 5 [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](05-arrays-labels.md) | [Japanese](../05-arrays-labels.md) )
 
-# Arrays, Expansion, and Stable Labels
+# Chapter 5: Arrays, Expansion, and Stable Labels
 
 Prerequisites: [01 Ordinals and ω₁](01-ordinals.md)
 

@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/07-closure-chains.md) | [Japanese](07-closure-chains.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) 7 [8](08-termination.md) ) ( [English](en/07-closure-chains.md) | [Japanese](07-closure-chains.md) )
 
-# ω₁ の中の閉包と、すべての段で結ばれた鎖
+# ７章: ω₁ の中の閉包と、すべての段で結ばれた鎖
 
 前提: [01 順序数と ω₁](01-ordinals.md)、[02 構造と初等部分構造](02-elementary-substructure.md)、[03 R_N](03-patterns.md)
 

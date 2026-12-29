@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/06-finite-reflection.md) | [Japanese](06-finite-reflection.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) 6 [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](en/06-finite-reflection.md) | [Japanese](06-finite-reflection.md) )
 
-# 有限反映
+# ６章: 有限反映
 
 前提: [02 構造と初等部分構造](02-elementary-substructure.md)、[03 R_N](03-patterns.md)、[04 R_N の性質 P1〜P7](04-pattern-properties.md)、[05 配列、展開、安定ラベル](05-arrays-labels.md)
 

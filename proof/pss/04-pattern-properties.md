@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/04-pattern-properties.md) | [Japanese](04-pattern-properties.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) 4 [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](en/04-pattern-properties.md) | [Japanese](04-pattern-properties.md) )
 
-# R_N の性質 P1〜P7
+# ４章: R_N の性質 P1〜P7
 
 前提: [01 順序数と ω₁](01-ordinals.md)、[02 構造と初等部分構造](02-elementary-substructure.md)、[03 R_N](03-patterns.md)
 

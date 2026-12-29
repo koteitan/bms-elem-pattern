@@ -1,4 +1,4 @@
-[← Back](../../README.md) | [English](README-en.md) | [Japanese](README.md)
+[← parent](../../README.md) | [English](README-en.md) | [Japanese](README.md)
 
 # Σₙ 初等部分構造による、すべての行数のバシク行列システムの停止性の証明
 

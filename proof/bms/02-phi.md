@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/02-phi.md) | [Japanese](02-phi.md)
+[← parent](README.md) ( [1](01-cofinal-continuity.md) 2 [3](03-block-form.md) [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](en/02-phi.md) | [Japanese](02-phi.md) )
 
-# 論理式 Φₘ：上端との結びつきを中から言う
+# ２章: 論理式 Φₘ：上端との結びつきを中から言う
 
 前提: [pss 04 R_N の性質 P1〜P7](../pss/04-pattern-properties.md)、[01 P4′ と P2′](01-cofinal-continuity.md)
 

@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](06-finite-reflection.md) | [Japanese](../06-finite-reflection.md)
+[← parent](../README-en.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) 6 [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](06-finite-reflection.md) | [Japanese](../06-finite-reflection.md) )
 
-# Finite Reflection
+# Chapter 6: Finite Reflection
 
 Prerequisites: [02 Structures and elementary substructures](02-elementary-substructure.md), [03 R_N](03-patterns.md), [04 Properties P1–P7 of R_N](04-pattern-properties.md), [05 Arrays, expansion, and stable labels](05-arrays-labels.md)
 

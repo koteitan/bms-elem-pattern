@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](02-elementary-substructure.md) | [Japanese](../02-elementary-substructure.md)
+[← parent](../README-en.md) ( [1](01-ordinals.md) 2 [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) [8](08-termination.md) ) ( [English](02-elementary-substructure.md) | [Japanese](../02-elementary-substructure.md) )
 
-# Structures and Elementary Substructures
+# Chapter 2: Structures and Elementary Substructures
 
 Prerequisites: [01 Ordinals and ω₁](01-ordinals.md)
 

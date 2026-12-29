@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/04-cofinal-predecessors.md) | [Japanese](04-cofinal-predecessors.md)
+[← parent](README.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) [3](03-block-form.md) 4 [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](en/04-cofinal-predecessors.md) | [Japanese](04-cofinal-predecessors.md) )
 
-# P7′：下端では前者が非有界
+# ４章: P7′：下端では前者が非有界
 
 前提: [pss 04 R_N の性質 P1〜P7](../pss/04-pattern-properties.md)、[02 論理式 Φₘ](02-phi.md)、[03 成分ごとの条件をブロックの形に書く](03-block-form.md)
 

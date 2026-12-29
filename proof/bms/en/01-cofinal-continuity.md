@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](01-cofinal-continuity.md) | [Japanese](../01-cofinal-continuity.md)
+[← parent](../README-en.md) ( 1 [2](02-phi.md) [3](03-block-form.md) [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](01-cofinal-continuity.md) | [Japanese](../01-cofinal-continuity.md) )
 
-# P4′ and P2′: Continuity and Closure at Every Level
+# Chapter 1: P4′ and P2′: Continuity and Closure at Every Level
 
 Prerequisites: [pss 02 Structures and elementary substructures](../../pss/en/02-elementary-substructure.md), [pss 03 R_N](../../pss/en/03-patterns.md), [pss 04 Properties P1–P7 of R_N](../../pss/en/04-pattern-properties.md)
 

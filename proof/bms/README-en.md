@@ -1,4 +1,4 @@
-[← Back](../../README-en.md) | [English](README-en.md) | [Japanese](README.md)
+[← parent](../../README-en.md) | [English](README-en.md) | [Japanese](README.md)
 
 # Termination Proof of the Bashicu Matrix System for Every Number of Rows via Σₙ-Elementary Substructures
 

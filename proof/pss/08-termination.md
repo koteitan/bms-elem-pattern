@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/08-termination.md) | [Japanese](08-termination.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) 8 ) ( [English](en/08-termination.md) | [Japanese](08-termination.md) )
 
-# 停止性と整礎性
+# ８章: 停止性と整礎性
 
 前提: [01 順序数と ω₁](01-ordinals.md)、[05 配列、展開、安定ラベル](05-arrays-labels.md)、[06 有限反映](06-finite-reflection.md)、[07 ω₁ の中の閉包と鎖](07-closure-chains.md)
 

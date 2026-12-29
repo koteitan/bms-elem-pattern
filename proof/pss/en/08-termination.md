@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](08-termination.md) | [Japanese](../08-termination.md)
+[← parent](../README-en.md) ( [1](01-ordinals.md) [2](02-elementary-substructure.md) [3](03-patterns.md) [4](04-pattern-properties.md) [5](05-arrays-labels.md) [6](06-finite-reflection.md) [7](07-closure-chains.md) 8 ) ( [English](08-termination.md) | [Japanese](../08-termination.md) )
 
-# Termination and Well-Foundedness
+# Chapter 8: Termination and Well-Foundedness
 
 Prerequisites: [01 Ordinals and ω₁](01-ordinals.md), [05 Arrays, expansion, and stable labels](05-arrays-labels.md), [06 Finite reflection](06-finite-reflection.md), [07 Closure inside ω₁ and chains](07-closure-chains.md)
 

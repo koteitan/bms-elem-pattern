@@ -1,6 +1,6 @@
-[← Back](../README-en.md) | [English](03-block-form.md) | [Japanese](../03-block-form.md)
+[← parent](../README-en.md) ( [1](01-cofinal-continuity.md) [2](02-phi.md) 3 [4](04-cofinal-predecessors.md) [5](05-finite-reflection.md) [6](06-termination.md) ) ( [English](03-block-form.md) | [Japanese](../03-block-form.md) )
 
-# Writing Coordinatewise Conditions in Block Form
+# Chapter 3: Writing Coordinatewise Conditions in Block Form
 
 Prerequisites: [pss 02 Structures and elementary substructures](../../pss/en/02-elementary-substructure.md) §5, [02 The formulas Φₘ](02-phi.md)
 
